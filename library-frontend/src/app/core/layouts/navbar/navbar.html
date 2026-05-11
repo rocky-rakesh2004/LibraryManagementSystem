@@ -1,0 +1,42 @@
+<nav class="navbar">
+
+  <div class="logo">
+    Library System
+  </div>
+
+  <div class="nav-links">
+
+    <a routerLink="/books">
+      Books
+    </a>
+
+    @if (!authService.isLoggedIn()) {
+
+      <a routerLink="/login">
+        Login
+      </a>
+
+      <a routerLink="/register">
+        Register
+      </a>
+
+    }
+
+    @if (authService.isLoggedIn()) {
+
+      <a routerLink="/admin">
+        Admin
+      </a>
+
+      <a
+        routerLink="/login"
+        (click)="logout()"
+      >
+        Logout
+      </a>
+
+    }
+
+  </div>
+
+</nav>

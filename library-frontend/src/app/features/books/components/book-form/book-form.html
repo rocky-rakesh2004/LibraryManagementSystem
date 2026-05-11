@@ -1,0 +1,46 @@
+<form
+  [formGroup]="bookForm"
+  (ngSubmit)="onSubmit()"
+  class="book-form"
+>
+
+  <input
+    type="text"
+    placeholder="Book Title"
+    formControlName="title"
+  />
+
+  <input
+    type="text"
+    placeholder="Author"
+    formControlName="author"
+  />
+
+  <input
+    type="text"
+    placeholder="Category"
+    formControlName="category"
+  />
+
+  <label class="checkbox">
+
+    <input
+      type="checkbox"
+      formControlName="available"
+    />
+
+    Available
+
+  </label>
+
+  <button type="submit">
+
+    {{
+      initialData
+      ? 'Update Book'
+      : 'Add Book'
+    }}
+
+  </button>
+
+</form>

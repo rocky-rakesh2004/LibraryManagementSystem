@@ -1,0 +1,54 @@
+.book-card {
+
+  background-color: white;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.available {
+  color: green;
+  font-weight: bold;
+}
+
+.not-available {
+  color: red;
+  font-weight: bold;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+
+  margin-top: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+
+  padding: 8px 14px;
+
+  border: none;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+  color: white;
+}
+
+.edit-btn {
+  background-color: #2563eb;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+}

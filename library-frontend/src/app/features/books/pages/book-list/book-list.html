@@ -1,0 +1,35 @@
+<div class="books-page">
+
+  <div class="search-bar">
+
+    <input
+      type="text"
+      placeholder="Search by title or author"
+      [(ngModel)]="search"
+    />
+
+    <button (click)="onSearch()">
+      Search
+    </button>
+
+  </div>
+
+  <div class="books-grid">
+
+    @for (book of books; track book.id) {
+
+      <app-book-card
+
+        [book]="book"
+
+        [isAdmin]="authService.isAdmin()"
+
+        (deleteBook)="deleteBook($event)"
+
+      />
+
+    }
+
+  </div>
+
+</div>

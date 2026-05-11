@@ -1,0 +1,51 @@
+<div class="admin-page">
+
+  <div class="form-section">
+
+    <h2>
+
+      {{
+        selectedBook
+        ? 'Edit Book'
+        : 'Add Book'
+      }}
+
+    </h2>
+
+    <app-book-form
+
+      [initialData]="selectedBook"
+
+      (submitForm)="onSubmit($event)"
+
+    />
+
+  </div>
+
+  <div class="books-section">
+
+    <h2>All Books</h2>
+
+    <div class="books-grid">
+
+      @for (book of books; track book.id) {
+
+        <app-book-card
+
+          [book]="book"
+
+          [isAdmin]="true"
+
+          (deleteBook)="deleteBook($event)"
+
+          (editBook)="onEdit($event)"
+
+        />
+
+      }
+
+    </div>
+
+  </div>
+
+</div>

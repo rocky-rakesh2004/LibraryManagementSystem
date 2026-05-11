@@ -1,0 +1,47 @@
+<div class="book-card">
+
+  <h2>{{ book.title }}</h2>
+
+  <p>
+    Author:
+    {{ book.author }}
+  </p>
+
+  <p>
+    Category:
+    {{ book.category }}
+  </p>
+
+  <p
+    [class.available]="book.available"
+    [class.not-available]="!book.available"
+  >
+    {{ book.available
+      ? 'Available'
+      : 'Not Available'
+    }}
+  </p>
+
+  @if (isAdmin) {
+
+    <div class="actions">
+
+      <button
+        class="edit-btn"
+        (click)="onEdit()"
+      >
+        Edit
+      </button>
+
+      <button
+        class="delete-btn"
+        (click)="onDelete()"
+      >
+        Delete
+      </button>
+
+    </div>
+
+  }
+
+</div>

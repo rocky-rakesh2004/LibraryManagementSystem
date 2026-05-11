@@ -1,0 +1,35 @@
+<div class="auth-container">
+
+  <form
+    [formGroup]="registerForm"
+    (ngSubmit)="onSubmit()"
+    class="auth-form"
+  >
+
+    <h2>Register</h2>
+
+    <input
+      type="text"
+      placeholder="Enter name"
+      formControlName="name"
+    />
+
+    <input
+      type="email"
+      placeholder="Enter email"
+      formControlName="email"
+    />
+
+    <input
+      type="password"
+      placeholder="Enter password"
+      formControlName="password"
+    />
+
+    <button type="submit">
+      Register
+    </button>
+
+  </form>
+
+</div>
